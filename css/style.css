@@ -1,0 +1,472 @@
+*{
+    margin: 0;
+    font-family: 'Montserrat',sans-serif;
+}
+
+body{
+    margin: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+html, body {
+    overflow-x: hidden; /* Corta cualquier cosa que intente salir por la derecha */
+    width: 100%;
+}
+
+#contenedor-1{
+    background: linear-gradient(
+    to bottom,
+        #5b0e6d 0%,
+        #2a0036 35%,
+        #0b0010 70%,
+        #000000 100%
+    );
+    height: auto;
+    color: white;
+    min-height: 100vh; /* Permite que el contenedor crezca si hay mucho contenido */
+    color: white;
+    padding-bottom: 50px; /* Un poco de espacio al final */
+}
+
+#contenedor-1 div.title{
+    padding-top: 30px;
+}
+
+#contenedor-1 div.title h1.tittle{
+    width: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Russo One', sans-serif;
+    letter-spacing: 8px;
+    padding: 5px;
+    margin: 0;
+    font-size: 450%;
+}
+
+#contenedor-1 p{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+#botones{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    height: auto;
+    width: auto;
+    margin-top: 40px;
+}
+
+#botones button{
+    padding: 18px 28px;
+    border-radius: 30px;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-transform: uppercase;
+    background: linear-gradient(
+        135deg,
+        #d946ef,
+        #9333ea,
+        #6d28d9
+    );
+    color: white;
+    box-shadow:
+        0 0 15px rgba(217, 70, 239, 0.6),
+        0 0 30px rgba(147, 51, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+#botones button:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 20px rgba(217, 70, 239, 0.9),
+        0 0 40px rgba(147, 51, 234, 0.7);
+}
+
+#botones .btn-secondary {
+    background: transparent;
+    border: 1px solid #c084fc;
+    box-shadow: none;
+    color: #c084fc;
+}
+
+#botones .btn-secondary:hover {
+    background: rgba(192, 132, 252, 0.15);
+}
+
+/*----- SERVICIOS -----*/
+
+#cont1{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.baner{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-top: px;
+    position: relative;
+    text-align: center;
+
+}
+
+.baner::after {
+    content: '';
+    width: 70px;
+    height: 3px;
+    background: linear-gradient(90deg, #B44CFF, #7F2BFF);
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+#cont1 div{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+#cont1 div section{
+    background: transparent;
+    border: 1px solid #c084fc;
+    box-shadow: none;
+    border-radius: 30px;
+    padding: 10px;
+    width: 20%;
+    transition: all 0.3s ease;
+    height: 300px;
+}
+
+#cont1 div section:hover{
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 20px rgba(217, 70, 239, 0.9),
+        0 0 40px rgba(147, 51, 234, 0.7);
+}
+
+#cont1 div section div i{
+    font-size: 100px;
+}
+
+
+#cont1 div section .titulo{
+    color: #c084fc;
+    font-size: 20px;
+    font-weight: bolder;
+    text-transform: uppercase;
+    padding: 20px 0;
+}
+
+#cont1 div section p{
+    text-transform: none;
+}
+
+#contenedor-1 #cont2{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#contenedor-1 #cont2 div.proyects{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 20px;
+}
+
+#contenedor-1 #cont2 div.proyects a {
+    display: block; 
+    width: 100%; /* Importante para el responsive */
+    max-width: 350px; /* Ajusta según el tamaño que quieras para tus bloques */
+    text-decoration: none;
+}
+
+#contenedor-1 #cont2 a{
+    color: white;
+    text-decoration: none;
+}
+
+#contenedor-1 #cont2 a #block{
+    padding: 150px 0; /* Padding arriba y abajo, 0 a los lados para controlar ancho con width */
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box; /* Para que el padding no sume al ancho total */
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-weight: bolder;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+#contenedor-1 #cont2 #block:hover{
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 20px rgba(217, 70, 239, 0.9),
+        0 0 40px rgba(147, 51, 234, 0.7);
+}
+
+#contenedor-1 #cont2 div.barber{background-image: url(../image/image\ \(1\).png);background-position: fixed;background-position: center;background-size: cover;}
+#contenedor-1 #cont2 div.hallowen{background-image: url(../image/hallowen.png);background-position: fixed;background-position: center;background-size: cover;}
+#contenedor-1 #cont2 div.mi-portafolio{background-image: url(../image/portafolio.png);background-position: fixed;background-position: center;background-size: cover;}
+
+
+
+/*----- PROYECTOS -----*/
+
+#contenedor-2{
+    background: linear-gradient(
+    to bottom,
+        #000000 0%,
+        #0b0010 35%,
+        #2a0036 70%,
+        #5b0e6d 100%
+    );
+    color: white;
+    min-height: 100vh; /* Permite que crezca según el contenido */
+    height: auto;
+}
+
+#contenedor-2 .baner{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-top: px;
+    position: relative;
+    text-align: center;
+
+}
+
+#contenedor-2 #cont3{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#contenedor-2 #cont3 div.cont{
+    display: flex;
+    align-items: center; /* Alinea verticalmente la imagen y el texto */
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px; /* Para que no se estire demasiado en pantallas anchas */
+    margin: 0 auto;    /* Centra el bloque */
+    padding: 20px 0;
+}
+
+#contenedor-2 #cont3 div.cont .img{
+    width: 70%;
+}
+
+#contenedor-2 #cont3 div.cont .img img{
+    width: 100%;    /* La imagen ocupará todo el ancho de los 450px */
+    height: auto;   /* Esto evita que se estire o se vea deformada */
+    object-fit: contain;
+}
+
+#contenedor-2 #cont3 div.cont div.text{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contenedor-2 #cont3 div.cont div.text p{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+}
+
+#contenedor-2 #cont3 div.cont div.text img{
+    width: 80%;    /* La imagen ocupará todo el ancho de los 450px */
+    height: auto;
+}
+
+#contenedor-2 #cont3 div.cont div.text img:hover {
+    filter: drop-shadow(0 0 10px #c084fc);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+#contenedor-2 #cont4{
+    padding: 20px 0px;
+}
+
+#contenedor-2 #cont4 p{
+    text-align: center;
+    margin: 20px 0;
+}
+
+#contenedor-2 #cont4 .contacto-buttons{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#contenedor-2 .contacto-buttons button.btn-primary{
+    padding: 18px 28px;
+    border-radius: 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-transform: uppercase;
+    background: transparent;
+    border: 1px solid #c084fc;
+    box-shadow: none;
+    color: #c084fc;
+    transition: all 0.3s ease;
+}
+
+#contenedor-2 .contacto-buttons button.btn-primary:hover{
+    background: linear-gradient(
+        135deg,
+        #d946ef,
+        #9333ea,
+        #6d28d9
+    );
+    box-shadow:
+        0 0 15px rgba(217, 70, 239, 0.6),
+        0 0 30px rgba(147, 51, 234, 0.4);
+    transform: translateY(-3px);
+    color: white;
+    border: none;
+}
+
+#contenedor-2 #footer{
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+    background: transparent;
+    letter-spacing: 0.08em;
+
+}
+
+#footer {
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  background: transparent;
+  letter-spacing: 0.08em;
+}
+
+#footer p {
+  margin: 0;
+}
+
+.contact-icons {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.contact-icons a {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.6rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-icons a:hover {
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+/* Estado inicial: invisible y un poco más abajo */
+.hidden {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+}
+
+@media screen and (max-width: 768px) {
+
+    #cont1 div, #contenedor-1 #cont2 div.proyects, #contenedor-2 #cont3 div.cont {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #cont1 div section, #contenedor-2 #cont3 div.cont p {
+        width: 80%; /* Ocupa casi todo el ancho en el celular */
+    }
+
+    #cont1 div section {
+        width: 85%; 
+        height: auto; /* Que el alto se adapte al contenido */
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    #contenedor-1 div.title h1.tittle {
+        font-size: 250%; /* Reduce el tamaño del título Skyline */
+    }
+
+    #contenedor-1 #cont2 .proyects a #block{
+        padding: 70px 0; /* Menos padding vertical, nada a los lados */
+        width: 90%;      /* Deja que el ancho lo maneje el contenedor */
+        text-align: center;
+    }
+    #contenedor-2 #cont3 div.cont div.text{
+        width: 90%;
+    }
+
+    #contenedor-2 #cont3 div.cont .img {
+        width: 80%;
+    }
+
+    #contenedor-2 #cont3 div.cont p{
+        width: 90%;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    #cont1 div section{
+        padding: 10px;
+        height: 300px;
+    }
+
+    #botones {
+        gap: 20px; /* Reduce el espacio entre botones en móvil */
+        flex-wrap: wrap; /* Si no caben, se pondrán uno abajo del otro */
+    }
+
+    #contenedor-1 div.title h1.tittle {
+        font-size: 200%; /* Un poco más pequeño para evitar saltos de línea raros */
+    }
+
+    #contenedor-1 #cont2 div.barber{
+        background-position: scroll;
+    }
+
+    .hidden {
+        transition: none;
+    }
+}
+

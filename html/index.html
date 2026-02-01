@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyline | Diseño y Desarrollo Web</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div id='contenedor-1'>
+        <div class="title hidden">
+            <h1 class="tittle">Skyline</h1>
+            <p>Páginas web claras, modernas y enfocadas en resultados</p>
+        </div>
+        <div id='botones' class="hidden">
+            <a href="#cont2"><button class="btn-primary">proyectos</button></a>
+            <a href="#cont4"><button class="btn-secondary">contacto</button></a>
+        </div>
+        <div id="cont1">
+            <p class='baner hidden'>que puedo hacer por tu negocio</p>
+            <div class="servicios-grid">
+                <section class="hidden">
+                    <div><i class="fa-solid fa-rocket"></i></div>
+                    <p class="titulo">Landing Pages</p>
+                    <p>Diseño de páginas de inicio impactantes, enfocadas en convertir visitantes en clientes.</p>
+                </section>
+                <section class="hidden">
+                    <div><i class="fa-solid fa-newspaper"></i></div>
+                    <p class="titulo">Páginas informativas</p>
+                    <p>Webs claras y profesionales para presentar tu negocio, producto o servicio.</p>
+                </section>
+                <section class="hidden">
+                    <div><i class="fa-solid fa-briefcase"></i></div>
+                    <p class="titulo">Portafolios web</p>
+                    <p>Portafolios personales o de emprendimientos, adaptados a cualquier dispositivo.</p>
+                </section>
+                <section class="hidden">
+                    <div><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <p class="titulo">Diseño responsive</p>
+                    <p>Todos los sitios se ven bien en celular, tablet y escritorio.</p>
+                </section>
+            </div>
+        </div>
+        <div id="cont2">
+            <p class='baner hidden'>proyectos</p>
+            <div class="proyects">
+                <a href="https://salvadormencias29-sys.github.io/barber_shop/"><div class="barber" id="block"><p>Barber Shop</p></div></a>
+                <a href="https://salvadormencias29-sys.github.io/HALLOWEN"><div class="hallowen" id="block"><p>Hallowen</p></div></a>
+                <a href="#contenedor-1"><div class="mi-portafolio" id="block"><p>Mi portafolio</p></div></a>
+            </div>
+        </div>
+    </div>
+    <div id='contenedor-2'>
+        <div id='cont3'>
+            <p class='baner hidden'>sobre mi</p>
+            <div class="cont hidden">
+                <div class="img"><img src="../image/logo-dev-removebg-preview.png" alt="Logo Dev"></div>
+                <div class="text">
+                    <p>Hola, soy Salvador, tengo 19 años y me especializo en diseño y desarrollo web con HTML y CSS. Mi objetivo es ayudar a negocios y emprendedores a tener presencia profesional en internet.</p>
+                    <img src="../image/logos-tech.png" alt="Tecnologías" class="tech-img">
+                </div>
+            </div>
+        </div>
+        <div id='cont4' class="hidden">
+            <div>
+                <p class='baner'>hablemos</p>
+                <p>¿Tienes un proyecto o idea? Contáctame y hablemos de cómo puedo ayudarte.</p>
+                <div class="contacto-buttons">
+                    <a href="https://wa.me/59178789344?text=Hola%20Salvador,%20vi%20tu%20portafolio%20Skyline%20y%20me%20gustaría%20cotizar%20un%20proyecto%20web." target="_blank">
+                        <button class="btn-primary">Cotizar mi proyecto</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="footer">
+            <p>Sitios rápidos • Diseño limpio • Adaptado a celulares</p>
+            <p>© 2026 SKYLE. Todos los derechos reservados.</p>
+            <div class="contact-icons">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://github.com/salvadormencias29-sys"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/skylinedesarrolloweb/"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
